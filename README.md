@@ -108,7 +108,7 @@ cat monitor.log     # Linux/macOS
 
 The tool includes a sophisticated alert system that:
 - 🔴 **Visual Warnings** - Red text and warning icons for threshold breaches
-- 🔊 **Audio Alerts** - System beeps (Windows) or voice alerts (macOS)
+- 🔊 **Audio Alerts** - System beeps (Windows) 
 - 📝 **Logging** - Persistent logging with timestamps for analysis (**Only when --logfile is specified**)
 - ⚙️ **Configurable Thresholds** - Customize alert levels per metric
 
